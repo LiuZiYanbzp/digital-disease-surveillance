@@ -15,6 +15,4 @@ By explicitly separating background noise and epidemic signals in search behavio
 ## Environment Requirements
 
 - **R** ≥ 4.1.0 (recommended: 4.1.2)
-- **R packages**: `shiny`, `shinycssloaders`, `ggplot2`, `dplyr`, `xts`, `fitdistrplus`, `lubridate`, `rstudioapi`
-- **Browser**: Chrome / Edge / Firefox (latest version)
 - **Recommended IDE**: RStudio (latest version)
